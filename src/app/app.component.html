@@ -1,0 +1,25 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <div class="card">
+    <h3>Add New Book</h3>
+    <label>Title</label>
+    <input [(ngModel)]="form.title" placeholder="e.g., Clean Code">
+    <label>Author</label>
+    <input [(ngModel)]="form.author" placeholder="e.g., Robert C. Martin">
+    <label>Price</label>
+    <input type="number" [(ngModel)]="form.price" placeholder="e.g., 29.99">
+    <div style="margin-top:10px;">
+      <button (click)="add()" [disabled]="!form.title || !form.author || form.price<=0">Add Book</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Books</h3>
+    <ul class="list">
+      <li *ngFor="let b of books">
+        {{ b.title }} — {{ b.author }} <span class="price">(${{ b.price }})</span>
+      </li>
+    </ul>
+  </div>
+</div>

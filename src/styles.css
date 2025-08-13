@@ -1,0 +1,11 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; }
+.container { max-width: 900px; margin: 32px auto; padding: 0 16px; }
+.card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.05); margin-bottom: 16px; }
+h1 { font-size: 28px; margin-bottom: 8px; }
+label { display:block; margin: 8px 0 4px; }
+input { width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 8px; }
+button { padding: 10px 16px; border: none; border-radius: 10px; background: #2563eb; color: white; cursor: pointer; }
+button:disabled{ opacity: .6; cursor: not-allowed; }
+.list { list-style: none; padding: 0; }
+.list li { padding: 8px 0; border-bottom: 1px dashed #e5e7eb; }
+.price { font-weight: 600; }
